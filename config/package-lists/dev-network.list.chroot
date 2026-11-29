@@ -1,0 +1,8 @@
+nmap
+netcat-openbsd
+tcpdump
+tshark
+traceroute
+mtr-tiny
+dnsutils
+iproute2

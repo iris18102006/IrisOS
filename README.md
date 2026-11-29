@@ -192,7 +192,20 @@ yet to be continued as a project
 
 
 ## How it looks like
+
 ![Desktop](screenshots/desktop.png)
 ![Applications](screenshots/applications.png)
 ![Terminal](screenshots/terminal.png)
  
+
+<img width="1271" height="815" alt="image" src="applications.png"/>
+<img width="1271" height="815" alt="image" src="desktop.png"/>
+<img width="1271" height="815" alt="image" src="terminal.png"/>
+
+
+
+
+## Preinstalled dev tools
+
+IrisOS ships with a dev setup out of the box: C/C++, Python, Node, Java, Rust, Go, SQL clients, containers, network tools and a modern CLI toolkit. Each category lives in its own file in config/package-lists/ (dev-*.list.chroot).
+

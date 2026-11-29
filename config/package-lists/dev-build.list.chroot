@@ -1,0 +1,7 @@
+build-essential
+gcc
+g++
+make
+cmake
+gdb
+pkg-config
