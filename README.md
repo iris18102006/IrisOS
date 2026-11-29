@@ -194,3 +194,7 @@ Go there and with just a click you have your own iso downloading immediately.
 
 
 
+
+## Preinstalled dev tools
+
+IrisOS ships with a dev setup out of the box: C/C++, Python, Node, Java, Rust, Go, SQL clients, containers, network tools and a modern CLI toolkit. Each category lives in its own file in config/package-lists/ (dev-*.list.chroot).
