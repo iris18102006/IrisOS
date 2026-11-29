@@ -11,3 +11,4 @@ wget-log*
 *.files
 *.packages
 live-image-*
+build-round2.log
