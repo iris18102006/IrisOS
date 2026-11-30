@@ -5,3 +5,5 @@ PRETTY_NAME="IrisOS 2.0 (trixie)"
 VERSION="2.0 (trixie)"
 VERSION_ID="2.0"
 VERSION_CODENAME=trixie
+HOME_URL="https://github.com/iris18102006/IrisOS"
+BUG_REPORT_URL="https://github.com/iris18102006/IrisOS/issues"
