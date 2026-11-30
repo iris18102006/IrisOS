@@ -20,3 +20,19 @@ window {
 mainbox {
     spacing: 8px;
 }
+
+inputbar {
+    children: [ prompt, entry ];
+    background-color: @bg-alt;
+    border-radius: 6px;
+    padding: 8px;
+    spacing: 8px;
+}
+prompt {
+    text-color: @primary;
+}
+entry {
+    text-color: @fg;
+    placeholder: "search...";
+    placeholder-color: @muted;
+}
