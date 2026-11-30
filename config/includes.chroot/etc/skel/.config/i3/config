@@ -5,3 +5,9 @@ floating_modifier $mod
 default_border pixel 2
 gaps inner 8
 gaps outer 2
+
+# colors (violet palette)
+client.focused          #9d7cd8 #161320 #ffffff #7c6ff2 #9d7cd8
+client.focused_inactive #3b3355 #161320 #a9a1c4 #3b3355 #3b3355
+client.unfocused        #2a2540 #161320 #6f6a85 #2a2540 #2a2540
+client.urgent           #f7768e #f7768e #ffffff #f7768e #f7768e
