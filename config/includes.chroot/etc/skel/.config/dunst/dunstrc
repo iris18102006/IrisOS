@@ -30,3 +30,9 @@ background = "#161320"
 foreground = "#d5ccff"
 frame_color = "#9d7cd8"
 timeout = 8
+
+[urgency_critical]
+background = "#161320"
+foreground = "#ffffff"
+frame_color = "#f7768e"
+timeout = 0
