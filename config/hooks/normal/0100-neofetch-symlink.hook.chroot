@@ -1,0 +1,2 @@
+#!/bin/sh
+ln -sf /usr/bin/fastfetch /usr/local/bin/neofetch
