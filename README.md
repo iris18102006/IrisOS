@@ -204,3 +204,4 @@ IrisOS ships with a dev setup out of the box: C/C++, Python, Node, Java, Rust, G
 
 ## i3 session
 - i3 is installed as a second desktop, pick it from the gear icon on the login screen.
+- `/etc/issue`, `/etc/issue.net` and `/etc/motd` set the login banners (TTY and ssh only).
