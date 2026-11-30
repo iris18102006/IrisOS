@@ -1,3 +1,7 @@
 NAME="IrisOS"
 ID=irisos
 ID_LIKE=debian
+PRETTY_NAME="IrisOS 2.0 (trixie)"
+VERSION="2.0 (trixie)"
+VERSION_ID="2.0"
+VERSION_CODENAME=trixie
