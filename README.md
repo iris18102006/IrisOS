@@ -210,3 +210,15 @@ yet to be continued as a project
 
 IrisOS ships with a dev setup out of the box: C/C++, Python, Node, Java, Rust, Go, SQL clients, containers, network tools and a modern CLI toolkit. Each category lives in its own file in config/package-lists/ (dev-*.list.chroot).
 
+<<<<<<< HEAD
+## Branding files
+- `/usr/lib/os-release` and `/etc/lsb-release` define the OS name and version.
+
+## i3 session
+- i3 is installed as a second desktop, pick it from the gear icon on the login screen.
+- `/etc/issue`, `/etc/issue.net` and `/etc/motd` set the login banners (TTY and ssh only).
+- picom (compositor) config lives in `/etc/skel/.config/picom/picom.conf`.
+- rofi (launcher) config and violet theme live in `/etc/skel/.config/rofi/`.
+- dunst (notifications) config lives in `/etc/skel/.config/dunst/dunstrc`.
+=======
+>>>>>>> origin/main
