@@ -11,3 +11,20 @@ client.focused          #9d7cd8 #161320 #ffffff #7c6ff2 #9d7cd8
 client.focused_inactive #3b3355 #161320 #a9a1c4 #3b3355 #3b3355
 client.unfocused        #2a2540 #161320 #6f6a85 #2a2540 #2a2540
 client.urgent           #f7768e #f7768e #ffffff #f7768e #f7768e
+
+# keybinds
+bindsym $mod+Return exec kitty
+bindsym $mod+d exec rofi -show drun
+bindsym $mod+q kill
+bindsym $mod+f fullscreen toggle
+bindsym $mod+Shift+space floating toggle
+bindsym $mod+h focus left
+bindsym $mod+j focus down
+bindsym $mod+k focus up
+bindsym $mod+l focus right
+bindsym $mod+Shift+h move left
+bindsym $mod+Shift+j move down
+bindsym $mod+Shift+k move up
+bindsym $mod+Shift+l move right
+bindsym $mod+Shift+r restart
+bindsym $mod+Shift+e exec i3-nagbar -t warning -m "Exit i3?" -B "Yes" "i3-msg exit"
