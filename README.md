@@ -206,3 +206,4 @@ IrisOS ships with a dev setup out of the box: C/C++, Python, Node, Java, Rust, G
 - i3 is installed as a second desktop, pick it from the gear icon on the login screen.
 - `/etc/issue`, `/etc/issue.net` and `/etc/motd` set the login banners (TTY and ssh only).
 - picom (compositor) config lives in `/etc/skel/.config/picom/picom.conf`.
+- rofi (launcher) config and violet theme live in `/etc/skel/.config/rofi/`.
