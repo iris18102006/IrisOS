@@ -1,21 +1,78 @@
-MIT License
+# IrisOS Proprietary License (IPL-1.0)
 
-Copyright (c) 2026 iris
+**Copyright © 2026 IrisOS. All rights reserved.**
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+IrisOS, including its source code, scripts, configuration files, artwork, logos, branding, documentation, and other original project materials, is proprietary software owned by its respective copyright holder.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+## 1. No License Granted
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+No license, permission, or other rights are granted to any person or organization to use, copy, modify, distribute, publish, reproduce, or create derivative works from IrisOS, except where the copyright holder grants explicit prior written permission.
+
+Access to this repository does not constitute permission to use, modify, or redistribute its contents.
+
+## 2. Copying and Redistribution Prohibited
+
+You may not copy, reproduce, mirror, fork, redistribute, republish, upload, or otherwise share IrisOS or any substantial portion of its contents without explicit prior written permission from the copyright holder.
+
+This restriction includes distributing modified versions, repackaged versions, installation images, ISO files, source archives, and derivative distributions.
+
+## 3. Modification and Experimentation
+
+You may not modify, adapt, reverse engineer where legally restrictable, extract, reuse, or experiment with IrisOS source code, scripts, configuration files, or other project materials without explicit prior written permission.
+
+Any permitted experimentation must remain within the scope of the permission granted.
+
+## 4. Commercial Use Prohibited
+
+You may not sell, license, sublicense, rent, lease, monetize, or commercially exploit IrisOS or its original project materials without explicit prior written permission.
+
+This includes selling the operating system, modified distributions, repackaged images, or products that incorporate protected IrisOS materials.
+
+## 5. Branding and Trademark Protection
+
+The IrisOS name, logo, visual identity, and other project branding may not be used to market, endorse, identify, or promote another product or distribution without explicit prior written permission.
+
+You may not misrepresent another product as IrisOS, imply official affiliation, or use IrisOS branding in a manner likely to cause confusion.
+
+This clause does not claim trademark rights beyond those available under applicable law.
+
+## 6. Closed-Source Derivatives and Relicensing
+
+You may not incorporate IrisOS materials into another project, whether open-source or closed-source, without explicit prior written permission.
+
+You may not relicense IrisOS materials, distribute proprietary modifications, or use IrisOS materials in a product whose licensing terms restrict the original copyright holder's rights.
+
+## 7. Third-Party Components
+
+IrisOS may include software, drivers, libraries, artwork, and other materials owned by third parties. Such components remain subject to their respective licenses and legal terms.
+
+This license does not override third-party licenses or claim ownership of materials that do not belong to the IrisOS copyright holder.
+
+## 8. Requests for Permission
+
+Requests to use, inspect beyond ordinary repository viewing, modify, experiment with, redistribute, or commercially exploit IrisOS materials must be submitted to the copyright holder and approved in writing before the proposed activity begins.
+
+Permission may be granted or denied at the copyright holder's sole discretion, subject to applicable law and any rights already granted by third-party licenses.
+
+Any approval must clearly identify the permitted activity and its scope.
+
+## 9. Termination
+
+Any permission granted under this license may be terminated according to its written terms and applicable law. Unauthorized use may result in legal action where available.
+
+## 10. No Warranty
+
+IrisOS is provided on an "AS IS" basis, without warranties of any kind, to the maximum extent permitted by applicable law.
+
+The copyright holder shall not be liable for claims or damages arising from the use or inability to use IrisOS, except where such exclusions are prohibited by law.
+
+## 11. Applicable Law
+
+This license is subject to applicable copyright, intellectual property, and other laws. Nothing in this document excludes rights or remedies that cannot lawfully be excluded.
+
+## 12. All Rights Reserved
+
+All rights not expressly granted in a separate written authorization are reserved by the copyright holder.
+
+**IrisOS Proprietary License — IPL-1.0**  
+Unauthorized use, copying, modification, redistribution, or commercial exploitation is prohibited to the extent permitted by applicable law.

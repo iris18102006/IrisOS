@@ -1,8 +1,9 @@
 # IrisOS Build
 
 A custom Debian-based live/installable Linux distribution built with `live-build` (Debian Live), targeting `debian/bookworm/amd64`.
-
+ 
 ## Overview
+
 
 - **Base:** Debian bookworm, amd64
 - **Desktop:** GNOME Core
@@ -13,7 +14,7 @@ A custom Debian-based live/installable Linux distribution built with `live-build
 - **Shell used for build:** fish
 
 ## Directory Structure
-
+ 
 ```
 irisos-build/
 ├── auto/
@@ -187,7 +188,17 @@ Go there and with just a click you have your own iso downloading immediately.
 
 
 
+yet to be continued as a project
+
+
+
 ## How it looks like
+
+![Desktop](screenshots/desktop.png)
+![Applications](screenshots/applications.png)
+![Terminal](screenshots/terminal.png)
+ 
+
 <img width="1271" height="815" alt="image" src="applications.png"/>
 <img width="1271" height="815" alt="image" src="desktop.png"/>
 <img width="1271" height="815" alt="image" src="terminal.png"/>
@@ -199,6 +210,7 @@ Go there and with just a click you have your own iso downloading immediately.
 
 IrisOS ships with a dev setup out of the box: C/C++, Python, Node, Java, Rust, Go, SQL clients, containers, network tools and a modern CLI toolkit. Each category lives in its own file in config/package-lists/ (dev-*.list.chroot).
 
+<<<<<<< HEAD
 ## Branding files
 - `/usr/lib/os-release` and `/etc/lsb-release` define the OS name and version.
 
@@ -208,3 +220,5 @@ IrisOS ships with a dev setup out of the box: C/C++, Python, Node, Java, Rust, G
 - picom (compositor) config lives in `/etc/skel/.config/picom/picom.conf`.
 - rofi (launcher) config and violet theme live in `/etc/skel/.config/rofi/`.
 - dunst (notifications) config lives in `/etc/skel/.config/dunst/dunstrc`.
+=======
+>>>>>>> origin/main
