@@ -207,3 +207,4 @@ IrisOS ships with a dev setup out of the box: C/C++, Python, Node, Java, Rust, G
 - `/etc/issue`, `/etc/issue.net` and `/etc/motd` set the login banners (TTY and ssh only).
 - picom (compositor) config lives in `/etc/skel/.config/picom/picom.conf`.
 - rofi (launcher) config and violet theme live in `/etc/skel/.config/rofi/`.
+- dunst (notifications) config lives in `/etc/skel/.config/dunst/dunstrc`.
