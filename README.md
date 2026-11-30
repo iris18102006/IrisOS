@@ -201,3 +201,6 @@ IrisOS ships with a dev setup out of the box: C/C++, Python, Node, Java, Rust, G
 
 ## Branding files
 - `/usr/lib/os-release` and `/etc/lsb-release` define the OS name and version.
+
+## i3 session
+- i3 is installed as a second desktop, pick it from the gear icon on the login screen.
