@@ -1,0 +1,8 @@
+# IrisOS dunst config
+[global]
+monitor = 0
+follow = mouse
+width = 320
+origin = top-right
+offset = 16x40
+notification_limit = 5
