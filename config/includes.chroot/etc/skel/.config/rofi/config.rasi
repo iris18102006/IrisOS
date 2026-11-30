@@ -1,0 +1,7 @@
+// IrisOS rofi config
+configuration {
+    modi: "drun,run";
+    show-icons: false;
+    display-drun: "run";
+    drun-display-format: "{name}";
+}
