@@ -4,6 +4,7 @@ A custom Debian-based live/installable Linux distribution built with `live-build
  
 ## Overview
 
+
 - **Base:** Debian bookworm, amd64
 - **Desktop:** GNOME Core
 - **Installer:** Calamares
