@@ -18,3 +18,15 @@ markup = full
 icon_position = off
 word_wrap = yes
 history_length = 20
+
+[urgency_low]
+background = "#161320"
+foreground = "#a9a1c4"
+frame_color = "#3b3355"
+timeout = 4
+
+[urgency_normal]
+background = "#161320"
+foreground = "#d5ccff"
+frame_color = "#9d7cd8"
+timeout = 8
