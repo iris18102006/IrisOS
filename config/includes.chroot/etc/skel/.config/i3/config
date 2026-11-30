@@ -54,3 +54,6 @@ bindsym XF86MonBrightnessUp exec brightnessctl set +10%
 bindsym XF86MonBrightnessDown exec brightnessctl set 10%-
 bindsym $mod+x exec i3lock -c 161320
 bindsym Print exec flameshot gui
+
+# bar
+exec_always --no-startup-id pkill polybar; polybar main
