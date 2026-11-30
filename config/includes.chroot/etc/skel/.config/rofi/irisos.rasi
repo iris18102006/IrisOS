@@ -1,0 +1,10 @@
+* {
+    bg:      #161320;
+    bg-alt:  #2a2540;
+    fg:      #d5ccff;
+    muted:   #6f6a85;
+    primary: #9d7cd8;
+    accent:  #7c6ff2;
+    background-color: transparent;
+    text-color: @fg;
+}

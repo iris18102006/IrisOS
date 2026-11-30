@@ -5,3 +5,5 @@ configuration {
     display-drun: "run";
     drun-display-format: "{name}";
 }
+
+@import "irisos.rasi"
