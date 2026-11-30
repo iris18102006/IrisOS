@@ -36,3 +36,17 @@ entry {
     placeholder: "search...";
     placeholder-color: @muted;
 }
+
+listview {
+    lines: 8;
+    scrollbar: false;
+    spacing: 4px;
+}
+element {
+    padding: 6px 8px;
+    border-radius: 6px;
+}
+element selected.normal {
+    background-color: @accent;
+    text-color: @bg;
+}
