@@ -1,14 +1,14 @@
 # IrisOS Build
 
-A custom Debian-based live/installable Linux distribution built with `live-build` (Debian Live), targeting `debian/bookworm/amd64`.
+A custom Debian-based live/installable Linux distribution built with `live-build` (Debian Live), targeting `debian/trixie/amd64` (Debian 13).
  
 ## Overview
 
 
-- **Base:** Debian bookworm, amd64
-- **Desktop:** GNOME Core
+- **Base:** Debian 13 (trixie), amd64, with `contrib non-free non-free-firmware` enabled
+- **Desktop:** GNOME Core (default) + i3 as a second session
 - **Installer:** Calamares
-- **Init system:** sysvinit
+- **Init system:** systemd
 - **Image type:** iso-hybrid (BIOS + UEFI bootable)
 - **Bootloaders:** syslinux (BIOS), grub-efi (UEFI)
 - **Shell used for build:** fish
@@ -121,7 +121,7 @@ Schema overrides require compilation to take effect — handled by the `0200-com
 
 ### `config/common` (key settings)
 - `LB_MODE="debian"`, `LB_SYSTEM="live"`
-- `LB_INITSYSTEM="sysvinit"`
+- `LB_INITSYSTEM="systemd"`
 - `LB_INITRAMFS="live-boot"`
 - `LB_CACHE_STAGES="bootstrap"` (only bootstrap stage is cached between builds)
 
