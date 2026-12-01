@@ -5,6 +5,9 @@
     "source": "/etc/fastfetch/irisos.txt",
     "color": { "1": "38;2;157;124;216" }
   },
+  "display": {
+    "color": { "title": "38;2;157;124;216", "keys": "38;2;157;124;216" }
+  },
   "modules": [
     "title", "separator", "os", "host", "kernel", "uptime",
     "packages", "shell", "de", "wm", "terminal", "cpu", "gpu",
