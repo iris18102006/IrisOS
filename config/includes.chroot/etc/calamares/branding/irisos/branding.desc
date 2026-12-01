@@ -30,6 +30,6 @@ images:
     productWelcome: "welcome.png"
 
 style:
-    sidebarBackground: "#2c3e50"
-    sidebarText: "#ffffff"
-    sidebarTextSelect: "#2980b9"
+    sidebarBackground: "#161320"
+    sidebarText: "#d5ccff"
+    sidebarTextSelect: "#7c6ff2"
