@@ -6,3 +6,6 @@ traceroute
 mtr-tiny
 dnsutils
 iproute2
+whois
+net-tools
+iperf3
