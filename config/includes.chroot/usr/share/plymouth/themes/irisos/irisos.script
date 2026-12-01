@@ -26,3 +26,24 @@ fun refresh_callback() {
 }
 Plymouth.SetRefreshFunction(refresh_callback);
 logo.sprite.SetOpacity(0);
+
+// progress bar under the logo
+bar_w = screen_w * 0.30;
+bar_h = 4;
+bar_x = screen_w / 2 - bar_w / 2;
+bar_y = screen_h * 0.42 + logo_size / 2 + 40;
+
+bar_bg.image = Image("progress-bg.png").Scale(bar_w, bar_h);
+bar_bg.sprite = Sprite(bar_bg.image);
+bar_bg.sprite.SetPosition(bar_x, bar_y, 1);
+
+bar_fg.original = Image("progress-fg.png");
+bar_fg.sprite = Sprite();
+bar_fg.sprite.SetPosition(bar_x, bar_y, 2);
+
+fun progress_callback(duration, progress) {
+    w = Math.Int(bar_w * progress);
+    if (w < 1) w = 1;
+    bar_fg.sprite.SetImage(bar_fg.original.Scale(w, bar_h));
+}
+Plymouth.SetBootProgressFunction(progress_callback);
