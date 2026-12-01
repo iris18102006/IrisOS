@@ -8,4 +8,4 @@ picture-uri='file:///usr/share/backgrounds/irisos-default.jpeg'
 picture-uri-dark='file:///usr/share/backgrounds/irisos-default.jpeg'
 picture-options='zoom'
 [org.gnome.shell]
-favorite-apps=['firefox-esr.desktop', 'org.gnome.Terminal.desktop', 'code.desktop', 'libreoffice-writer.desktop', 'org.gnome.Nautilus.desktop']
+favorite-apps=['firefox-esr.desktop', 'org.gnome.Terminal.desktop', 'geany.desktop', 'libreoffice-writer.desktop', 'org.gnome.Nautilus.desktop']
