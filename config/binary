@@ -62,7 +62,7 @@ LB_DEBIAN_INSTALLER_PRESEEDFILE=""
 LB_DEBIAN_INSTALLER_GUI="false"
 
 # Set hdd label
-LB_HDD_LABEL="UBUNTU"
+LB_HDD_LABEL="IRISOS"
 
 # Set hdd filesystem size
 LB_HDD_SIZE="10000"
@@ -74,10 +74,10 @@ LB_HDD_PARTITION_START=""
 LB_ISO_APPLICATION="IrisOS Live"
 
 # Set iso preparer
-LB_ISO_PREPARER="live-build 3.0~a57-1; http://packages.qa.debian.org/live-build"
+LB_ISO_PREPARER="IrisOS; https://github.com/iris18102006/IrisOS"
 
 # Set iso publisher
-LB_ISO_PUBLISHER="Debian Live project; http://live.debian.net/; debian-live@lists.debian.org"
+LB_ISO_PUBLISHER="IrisOS; https://github.com/iris18102006/IrisOS"
 
 # Set iso volume (max 32 chars)
 LB_ISO_VOLUME="IrisOS trixie"
