@@ -17,38 +17,20 @@ A custom Debian-based live/installable Linux distribution built with `live-build
  
 ```
 irisos-build/
-├── auto/
-│   └── config                  # Safe, repeatable lb config invocation
+├── auto/config                      # repeatable lb config invocation
 ├── config/
-│   ├── binary                  # Binary-stage options (bootloader, ISO metadata, etc.)
-│   ├── common                  # Common live-build options
-│   ├── package-lists/
-│   │   ├── desktop.list.chroot     # Network stack (NetworkManager, wireless-tools, wpasupplicant)
-│   │   ├── iris-core.list.chroot   # GNOME core, dev tools, embedded tools, productivity apps
-│   │   ├── live.list.chroot        # live-boot, live-config
-│   │   ├── my.list.chroot          # Calamares installer, syslinux-utils, libpam-systemd
-│   │   ├── firmware.list.chroot    # Hardware firmware (WiFi, GPU, etc.)
-│   │   └── kernel.list.chroot      # linux-image-amd64
-│   ├── hooks/
-│   │   └── normal/
-│   │       ├── 0150-plymouth-theme.hook.chroot   # Activates the irisos Plymouth theme
-│   │       └── 0200-compile-schemas.hook.chroot  # Compiles glib schema overrides
+│   ├── binary, common, bootstrap    # live-build options
+│   ├── bootloaders/splash.svg       # syslinux menu background
+│   ├── package-lists/               # *.list.chroot (see below)
+│   ├── hooks/normal/                # chroot hooks (os-release divert, plymouth, schemas, neofetch link)
 │   └── includes.chroot/
-│       ├── etc/
-│       │   ├── os-release                        # Custom OS identity (IrisOS 1.0)
-│       │   ├── motd                               # Login welcome message
-│       │   └── calamares/branding/irisos/
-│       │       ├── branding.desc                  # Calamares branding config
-│       │       ├── logo.png
-│       │       └── welcome.png
-│       └── usr/share/
-│           ├── glib-2.0/schemas/
-│           │   └── 99_irisos.gschema.override     # Default theme/icon/cursor/wallpaper
-│           └── plymouth/themes/irisos/
-│               ├── irisos.plymouth
-│               ├── irisos.script
-│               └── logo.png
-└── chroot/                     # Generated chroot filesystem (build artifact, not source-controlled)
+│       ├── etc/                     # os-release, motd, issue, fastfetch, calamares, skel (bashrc, i3, polybar, rofi, picom, dunst)
+│       └── usr/
+│           ├── lib/os-release       # IrisOS 2.0 identity
+│           └── share/               # backgrounds, plymouth theme, glib schema override, pixmaps + hicolor icons
+├── screenshots/
+├── CHANGELOG.md
+└── README.md
 ```
 
 ## Package Lists
