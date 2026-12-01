@@ -9,3 +9,6 @@ picture-uri-dark='file:///usr/share/backgrounds/irisos-default.jpeg'
 picture-options='zoom'
 [org.gnome.shell]
 favorite-apps=['firefox-esr.desktop', 'org.gnome.Terminal.desktop', 'geany.desktop', 'libreoffice-writer.desktop', 'org.gnome.Nautilus.desktop']
+
+[org.gnome.login-screen]
+logo='/usr/share/pixmaps/irisos-logo.png'
