@@ -10,7 +10,7 @@ LB_BINARY_FILESYSTEM="fat16"
 LB_APT_INDICES="true"
 
 # Set boot parameters
-LB_BOOTAPPEND_LIVE="boot=live components quiet splash username=iris"
+LB_BOOTAPPEND_LIVE="boot=live components quiet splash username=iris hostname=irisos user-fullname=Iris"
 
 # Set boot parameters
 LB_BOOTAPPEND_INSTALL=""
