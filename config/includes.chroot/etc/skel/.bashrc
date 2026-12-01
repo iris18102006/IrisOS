@@ -25,6 +25,9 @@ if ! shopt -oq posix; then
     fi
 fi
 
+# violet prompt
+PS1='\[\e[38;2;157;124;216m\]\u@\h\[\e[0m\] \[\e[38;2;124;111;242m\]\w\[\e[0m\]\$ '
+
 # colors + ls aliases
 if [ -x /usr/bin/dircolors ]; then
     eval "$(dircolors -b)"
