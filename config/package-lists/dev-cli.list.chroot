@@ -9,3 +9,5 @@ jq
 tree
 curl
 wget
+ncdu
+zoxide
