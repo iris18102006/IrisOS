@@ -13,3 +13,16 @@ logo.sprite = Sprite(logo.image);
 logo.sprite.SetX(screen_w / 2 - logo_size / 2);
 logo.sprite.SetY(screen_h * 0.42 - logo_size / 2);
 logo.sprite.SetOpacity(1.0);
+
+// fade in, then a slow breathing pulse
+frame = 0;
+fun refresh_callback() {
+    frame++;
+    if (frame < 50)
+        opacity = frame / 50;
+    else
+        opacity = 0.85 + 0.15 * Math.Sin(frame / 15);
+    logo.sprite.SetOpacity(opacity);
+}
+Plymouth.SetRefreshFunction(refresh_callback);
+logo.sprite.SetOpacity(0);
