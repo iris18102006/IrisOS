@@ -3,10 +3,15 @@ color-scheme='prefer-dark'
 gtk-theme='Orchis-Dark'
 icon-theme='Papirus-Dark'
 cursor-theme='Bibata-Modern-Classic'
+accent-color='purple'
 [org.gnome.desktop.background]
 picture-uri='file:///usr/share/backgrounds/irisos-default.jpeg'
 picture-uri-dark='file:///usr/share/backgrounds/irisos-default.jpeg'
 picture-options='zoom'
+[org.gnome.desktop.screensaver]
+picture-uri='file:///usr/share/backgrounds/irisos-default.jpeg'
+picture-options='zoom'
+
 [org.gnome.shell]
 favorite-apps=['firefox-esr.desktop', 'org.gnome.Terminal.desktop', 'geany.desktop', 'libreoffice-writer.desktop', 'org.gnome.Nautilus.desktop']
 
