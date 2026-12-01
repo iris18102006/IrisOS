@@ -62,11 +62,12 @@ picture-uri-dark='file:///usr/share/backgrounds/irisos-default.jpeg'
 picture-options='zoom'
 
 [org.gnome.shell]
-favorite-apps=['firefox-esr.desktop', 'org.gnome.Terminal.desktop', 'code.desktop', 'libreoffice-writer.desktop', 'org.gnome.Nautilus.desktop']
+favorite-apps=['firefox-esr.desktop', 'org.gnome.Terminal.desktop', 'geany.desktop', 'libreoffice-writer.desktop', 'org.gnome.Nautilus.desktop']
 ```
 
 - **GTK theme:** Orchis-Dark (from `orchis-gtk-theme`, Debian's own build — verified via chroot, differs from Ubuntu's package)
-- **Icon theme:** Papirus-Dark (Tela was considered but is not packaged in bookworm)
+- **Icon theme:** Papirus-Dark (from `papirus-icon-theme`; Tela was considered but is not packaged in Debian)
+- **Accent color:** purple
 - **Cursor theme:** Bibata-Modern-Classic (from `bibata-cursor-theme`; verified variants available: Modern-Amber, Modern-Classic, Modern-Ice, Original-Amber, Original-Classic, Original-Ice)
 
 Schema overrides require compilation to take effect — handled by the `0200-compile-schemas.hook.chroot` hook, which runs `glib-compile-schemas /usr/share/glib-2.0/schemas/` during the chroot stage.
@@ -75,23 +76,24 @@ Schema overrides require compilation to take effect — handled by the `0200-com
 
 ### Plymouth (boot splash)
 - Theme: `irisos` (custom), located at `config/includes.chroot/usr/share/plymouth/themes/irisos/`
-- Files: `irisos.plymouth`, `irisos.script`, `logo.png`
+- Files: `irisos.plymouth`, `irisos.script`, `logo.png` (transparent violet flower), `progress-bg.png`, `progress-fg.png`
+- Violet background, logo scaled to the screen, fade-in + slow pulse, thin progress bar
 - Activated via `0150-plymouth-theme.hook.chroot`, which runs `plymouth-set-default-theme -R irisos` during the chroot stage
 
 ### Calamares (installer)
 - Branding directory: `config/includes.chroot/etc/calamares/branding/irisos/`
-- `branding.desc` key settings:
-  - `productName`: IrisOS
-  - `versionedName`: IrisOS 1.0
-  - `windowSize`: 800px, 520px
-  - `sidebar`: widget (enabled, shows install step progress)
-  - Sidebar colors: background `#2c3e50`, text `#ffffff`, selected `#2980b9`
-  - `productLogo` / `productIcon`: `logo.png` (1024×1024)
-  - `productWelcome`: `welcome.png` (currently 1024×1024 — square; window is 800×520 landscape, so this image is not yet cropped to match aspect ratio. **Known cosmetic issue, not yet fixed.**)
+- `branding.desc`: `componentName: irisos`, product strings (IrisOS 2.0), project URLs, window 800x520, widget sidebar
+- Sidebar colors: background `#161320`, text `#d5ccff`, selected `#7c6ff2`
+- `logo.png` / `productIcon`: 256x256 transparent violet flower
+- `welcome.png`: 1000x650 landscape (fits the 800x520 window)
+- `show.qml`: simple violet slideshow shown while installing
 
 ### OS Identity
-- `/etc/os-release` — reports `IrisOS 1.0`, links to `irisos.org` and the project's GitHub
-- `/etc/motd` — "Welcome to IrisOS"
+- `/usr/lib/os-release` reports `IrisOS 2.0 (trixie)` (`/etc/os-release` is Debian's symlink to it). Hook `0050-divert-os-release` diverts the file so `base-files` upgrades don't revert it
+- `/etc/lsb-release`, `/etc/issue`, `/etc/issue.net`, `/etc/motd` set the login banners and version strings
+- `LOGO=irisos` resolves to the icons in `/usr/share/icons/hicolor/*/apps/irisos.png` (shown in GNOME Settings > About)
+- GDM login screen shows `/usr/share/pixmaps/irisos-logo.png`
+- Live kernel cmdline sets `hostname=irisos` and `user-fullname=Iris`
 
 ## Build Configuration
 
