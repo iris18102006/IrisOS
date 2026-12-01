@@ -5,3 +5,4 @@ make
 cmake
 gdb
 pkg-config
+clang
