@@ -11,6 +11,7 @@ tree
 build-essential
 gdb
 git
+gnome-terminal
 python3
 python3-pip
 python3-venv
