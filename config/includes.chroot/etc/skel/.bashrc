@@ -43,3 +43,11 @@ alias fetch='fastfetch --logo /etc/irisos-logo.txt'
 # debian names these batcat / fdfind
 command -v batcat >/dev/null 2>&1 && alias bat='batcat'
 command -v fdfind >/dev/null 2>&1 && alias fd='fdfind'
+
+# smarter cd
+command -v zoxide >/dev/null 2>&1 && eval "$(zoxide init bash)"
+
+# greeting: only in a real terminal
+if [ -t 1 ] && command -v fastfetch >/dev/null 2>&1; then
+    fastfetch
+fi
