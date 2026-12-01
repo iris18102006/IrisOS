@@ -33,3 +33,6 @@ style:
     sidebarBackground: "#161320"
     sidebarText: "#d5ccff"
     sidebarTextSelect: "#7c6ff2"
+
+slideshow: "show.qml"
+slideshowAPI: 2
