@@ -52,15 +52,16 @@ irisos-build/
 ```
 
 ## Package Lists
-
 | File | Contents |
 |---|---|
-| `desktop.list.chroot` | `network-manager`, `wireless-tools`, `wpasupplicant` |
-| `iris-core.list.chroot` | `gnome-core`, `gnome-tweaks`, `gnome-shell-extension-prefs`, `neofetch`, `htop`, `btop`, `tree`, `build-essential`, `gdb`, `git`, `python3`, `python3-pip`, `python3-venv`, `gcc`, `g++`, `make`, `cmake`, `curl`, `wget`, `zip`, `unzip`, `nano`, `vim`, `geany`, `python3-serial`, `minicom`, `openocd`, `avrdude`, `firefox-esr`, `libreoffice-writer`, `libreoffice-calc`, `pdfarranger`, `evince`, `flatpak`, `calamares`, `calamares-settings-debian`, `plymouth`, `plymouth-themes` |
-| `live.list.chroot` | `live-boot`, `live-config`, `syslinux-utils`, `libpam-systemd` |
-| `my.list.chroot` | `orchis-gtk-theme`, `bibata-cursor-theme` |
-| `firmware.list.chroot` | `firmware-linux`, `firmware-misc-nonfree`, `firmware-iwlwifi`, `firmware-realtek`, `firmware-amd-graphics` |
-| `kernel.list.chroot` | `linux-image-amd64` |
+| `desktop.list.chroot` | NetworkManager, wireless-tools, wpasupplicant |
+| `iris-core.list.chroot` | GNOME core, tweaks, fastfetch, gnome-terminal, geany, embedded tools (minicom, openocd, avrdude), Firefox ESR, LibreOffice, Calamares, Plymouth |
+| `iris-i3.list.chroot` | i3, polybar, picom, rofi, dunst, feh, kitty, flameshot and friends |
+| `live.list.chroot` | live-boot, live-config |
+| `my.list.chroot` | syslinux-utils, libpam-systemd, Orchis theme, Bibata cursor, Papirus icons |
+| `firmware.list.chroot` | firmware-linux, misc-nonfree, iwlwifi, realtek, amd-graphics |
+| `kernel.list.chroot` | linux-image-amd64 |
+| `dev-*.list.chroot` | dev tools split by area: archive, build, cli, containers, debug, editors, go, java, network, node, python, rust, sql, vcs |
 
 ## Theming
 
