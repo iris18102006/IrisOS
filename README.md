@@ -122,34 +122,21 @@ lb config noauto --architecture amd64 -b iso-hybrid --bootloaders "syslinux grub
 **Note:** flag names depend on your installed live-build version. This project uses `-b`/`--binary-image` (singular) and a combined `--bootloaders "syslinux grub-efi"` flag — earlier attempts using `--binary-images` (plural) and separate `--bootloader-bios`/`--bootloader-efi` flags failed with "unrecognized option" on this version.
 
 ## Build Instructions
+You need a recent `live-build` (Ubuntu's packaged one is too old for trixie, use Debian's).
 
-```fish
-cd ~/irisos-build
-
-# Full clean rebuild (safe — restores config via auto/config)
-sudo lb clean
-sudo lb config
-sudo lb build
+```sh
+sudo lb clean --purge
+./auto/config
+sudo lb build 2>&1 | tee build.log
 ```
 
-### Chroot inspection (manual apt/dpkg access)
-The chroot has no network access or `/proc`, `/sys`, `/dev` by default when entered manually (outside of `lb build`'s own lifecycle). To manually run `apt-get`/`dpkg` inside it for package verification:
+Test the ISO in QEMU:
 
-```fish
-sudo cp /etc/resolv.conf ~/irisos-build/chroot/etc/resolv.conf
-sudo mount --bind /proc ~/irisos-build/chroot/proc
-sudo mount --bind /sys ~/irisos-build/chroot/sys
-sudo mount --bind /dev ~/irisos-build/chroot/dev
-
-sudo chroot ~/irisos-build/chroot apt-get update
-# ... do work ...
-
-sudo umount ~/irisos-build/chroot/proc
-sudo umount ~/irisos-build/chroot/sys
-sudo umount ~/irisos-build/chroot/dev
+```sh
+qemu-system-x86_64 -enable-kvm -m 4G -cdrom live-image-amd64.hybrid.iso
 ```
 
-Always unmount before running `lb build` again.
+Build artifacts (`chroot/`, `cache/`, `*.iso`, logs) are in `.gitignore`.
 
 ## Build History Notes
 
