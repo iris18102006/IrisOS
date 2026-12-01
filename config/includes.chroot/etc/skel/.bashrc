@@ -38,7 +38,7 @@ alias ll='ls -alF'
 alias la='ls -A'
 alias l='ls -CF'
 
-alias fetch='fastfetch --logo /etc/irisos-logo.txt'
+alias fetch='fastfetch --logo /etc/irisos-logo.txt --logo-color-1 "38;2;157;124;216"'
 
 # debian names these batcat / fdfind
 command -v batcat >/dev/null 2>&1 && alias bat='batcat'
