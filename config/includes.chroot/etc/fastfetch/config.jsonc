@@ -3,7 +3,7 @@
   "logo": {
     "type": "file",
     "source": "/etc/fastfetch/irisos.txt",
-    "color": { "1": "red" }
+    "color": { "1": "38;2;157;124;216" }
   },
   "modules": [
     "title", "separator", "os", "host", "kernel", "uptime",
