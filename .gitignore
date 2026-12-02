@@ -1,14 +1,9 @@
 chroot/
-chroot.*
 binary/
-binary.*
 cache/
 .build/
 *.iso
-*.log
-wget-log*
-*.contents
-*.files
-*.packages
+*.img
+build-log.txt
 live-image-*
-build-round2.log
+chroot.*
