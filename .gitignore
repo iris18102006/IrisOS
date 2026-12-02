@@ -7,3 +7,7 @@ cache/
 build-log.txt
 live-image-*
 chroot.*
+wget-log*
+binary.*
+*.log
+*.bak
