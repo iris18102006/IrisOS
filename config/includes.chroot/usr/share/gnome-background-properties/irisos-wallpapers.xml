@@ -1,0 +1,58 @@
+<?xml version="1.0"?>
+<!DOCTYPE wallpapers SYSTEM "gnome-wp-list.dtd">
+<wallpapers>
+  <wallpaper deleted="false">
+    <name>Iris 1</name>
+    <filename>/usr/share/backgrounds/irisos/361338.jpg</filename>
+    <filename-dark>/usr/share/backgrounds/irisos/361338.jpg</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Iris 2</name>
+    <filename>/usr/share/backgrounds/irisos/362060.jpg</filename>
+    <filename-dark>/usr/share/backgrounds/irisos/362060.jpg</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Iris 3</name>
+    <filename>/usr/share/backgrounds/irisos/413308.jpg</filename>
+    <filename-dark>/usr/share/backgrounds/irisos/413308.jpg</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Iris 4</name>
+    <filename>/usr/share/backgrounds/irisos/419822.jpg</filename>
+    <filename-dark>/usr/share/backgrounds/irisos/419822.jpg</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Iris 5</name>
+    <filename>/usr/share/backgrounds/irisos/430506.jpg</filename>
+    <filename-dark>/usr/share/backgrounds/irisos/430506.jpg</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Iris 6</name>
+    <filename>/usr/share/backgrounds/irisos/431464.jpg</filename>
+    <filename-dark>/usr/share/backgrounds/irisos/431464.jpg</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Iris 7</name>
+    <filename>/usr/share/backgrounds/irisos/452981.jpg</filename>
+    <filename-dark>/usr/share/backgrounds/irisos/452981.jpg</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Iris 8</name>
+    <filename>/usr/share/backgrounds/irisos/729285.jpg</filename>
+    <filename-dark>/usr/share/backgrounds/irisos/729285.jpg</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+  <wallpaper deleted="false">
+    <name>Iris 9</name>
+    <filename>/usr/share/backgrounds/irisos/1202929.jpg</filename>
+    <filename-dark>/usr/share/backgrounds/irisos/1202929.jpg</filename-dark>
+    <options>zoom</options>
+  </wallpaper>
+</wallpapers>

@@ -1,0 +1,4 @@
+#!/bin/sh
+set -e
+sed -i "s/^Name=.*/Name=Install IrisOS/" /usr/share/applications/calamares-install-debian.desktop
+sed -i "s/^Name=.*/Name=IrisOS/" /usr/share/desktop-directories/Debian.directory

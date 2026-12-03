@@ -3,14 +3,15 @@
   "logo": {
     "type": "file",
     "source": "/etc/fastfetch/irisos.txt",
+    "padding": { "right": 2 },
     "color": { "1": "38;2;157;124;216" }
   },
   "display": {
     "color": { "title": "38;2;157;124;216", "keys": "38;2;157;124;216" }
   },
   "modules": [
-    "title", "separator", "os", "host", "kernel", "uptime",
-    "packages", "shell", "de", "wm", "terminal", "cpu", "gpu",
-    "memory", "disk", "break", "colors"
+    "title", "separator", "os", "kernel", "uptime",
+    "packages", "shell", "de", "wm", "terminal",
+    "memory", "break", "colors"
   ]
 }

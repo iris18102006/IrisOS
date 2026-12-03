@@ -1,0 +1,4 @@
+#!/bin/sh
+set -e
+# /etc/os-release must point at the branded file, not be its own copy
+ln -sf ../usr/lib/os-release /etc/os-release

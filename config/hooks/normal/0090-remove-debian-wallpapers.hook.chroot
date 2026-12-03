@@ -1,0 +1,5 @@
+#!/bin/sh
+set -e
+# remove the Debian/GNOME wallpaper lists so only the Iris ones show in Appearance
+find /usr/share/gnome-background-properties -name "*.xml" ! -name "irisos-wallpapers.xml" -delete
+rm -rf /usr/share/backgrounds/gnome
