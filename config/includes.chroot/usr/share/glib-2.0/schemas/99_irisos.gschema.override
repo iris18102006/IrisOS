@@ -17,8 +17,3 @@ favorite-apps=['firefox-esr.desktop', 'org.gnome.Terminal.desktop', 'geany.deskt
 
 [org.gnome.login-screen]
 logo='/usr/share/pixmaps/irisos-logo.png'
-
-[org.gnome.desktop.background]
-picture-uri='file:///usr/share/backgrounds/irisos/413308.jpg'
-picture-uri-dark='file:///usr/share/backgrounds/irisos/413308.jpg'
-picture-options='zoom'
