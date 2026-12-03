@@ -4,3 +4,6 @@ sed -i 's/^timeout 0/timeout 30/' binary/isolinux/isolinux.cfg
 sed -i 's/^menu title .*/menu title IrisOS/' binary/isolinux/menu.cfg
 sed -i 's/Live system (amd64)/IrisOS Live/' binary/isolinux/live.cfg
 sed -i 's/Live Boot Menu with GRUB/IrisOS Live/' binary/boot/grub/live-theme/theme.txt
+echo 'set timeout=3' >> binary/boot/grub/config.cfg
+sed -i 's/menuentry "Live system (amd64)"/menuentry "IrisOS Live"/' binary/boot/grub/grub.cfg
+sed -i 's/Live system (amd64 fail-safe mode)/IrisOS Live (fail-safe)/' binary/boot/grub/grub.cfg binary/isolinux/live.cfg
