@@ -11,7 +11,7 @@
   },
   "modules": [
     "title", "separator", "os", "kernel", "uptime",
-    "packages", "shell", "de", "wm", "terminal", "cpu",
-    "memory", "disk", "break", "colors"
+    "packages", "shell", "de", "wm", "terminal",
+    "memory", "break", "colors"
   ]
 }
