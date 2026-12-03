@@ -1,9 +1,40 @@
 #!/bin/sh
 set -e
-sed -i 's/^timeout 0/timeout 30/' binary/isolinux/isolinux.cfg
-sed -i 's/^menu title .*/menu title IrisOS/' binary/isolinux/menu.cfg
-sed -i 's/Live system (amd64)/IrisOS Live/' binary/isolinux/live.cfg
-sed -i 's/Live Boot Menu with GRUB/IrisOS Live/' binary/boot/grub/live-theme/theme.txt
-echo 'set timeout=3' >> binary/boot/grub/config.cfg
-sed -i 's/menuentry "Live system (amd64)"/menuentry "IrisOS Live"/' binary/boot/grub/grub.cfg
-sed -i 's/Live system (amd64 fail-safe mode)/IrisOS Live (fail-safe)/' binary/boot/grub/grub.cfg binary/isolinux/live.cfg
+
+# BIOS / ISOLINUX
+if [ -f binary/isolinux/isolinux.cfg ]; then
+    sed -i 's/^timeout 0/timeout 30/' binary/isolinux/isolinux.cfg
+fi
+
+if [ -f binary/isolinux/menu.cfg ]; then
+    sed -i 's/^menu title .*/menu title IrisOS/' binary/isolinux/menu.cfg
+fi
+
+if [ -f binary/isolinux/live.cfg ]; then
+    sed -i 's/Live system (amd64)/IrisOS Live/g' binary/isolinux/live.cfg
+    sed -i 's/Live system (amd64 fail-safe mode)/IrisOS Live (fail-safe)/g' binary/isolinux/live.cfg
+fi
+
+# GRUB
+if [ -f binary/boot/grub/live-theme/theme.txt ]; then
+    sed -i 's/Live Boot Menu with GRUB/IrisOS Live/' binary/boot/grub/live-theme/theme.txt
+fi
+
+if [ -f binary/boot/grub/config.cfg ]; then
+    if ! grep -q '^set timeout=3$' binary/boot/grub/config.cfg; then
+        echo 'set timeout=3' >> binary/boot/grub/config.cfg
+    fi
+fi
+
+if [ -f binary/boot/grub/grub.cfg ]; then
+    sed -i 's/menuentry "Live system (amd64)"/menuentry "IrisOS Live"/' binary/boot/grub/grub.cfg
+    sed -i 's/Live system (amd64 fail-safe mode)/IrisOS Live (fail-safe)/' binary/boot/grub/grub.cfg
+fi
+
+# UEFI GRUB
+if [ -f binary/boot/grub/x86_64-efi/grub.cfg ]; then
+    sed -i 's/menuentry "Live system (amd64)"/menuentry "IrisOS Live"/' binary/boot/grub/x86_64-efi/grub.cfg
+    sed -i 's/Live system (amd64 fail-safe mode)/IrisOS Live (fail-safe)/' binary/boot/grub/x86_64-efi/grub.cfg
+fi
+
+exit 0
