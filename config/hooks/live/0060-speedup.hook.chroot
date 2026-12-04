@@ -1,5 +1,5 @@
 #!/bin/sh
 set -e
-for u in apt-daily.timer apt-daily-upgrade.timer man-db.timer e2scrub_all.timer fstrim.timer NetworkManager-wait-online.service systemd-networkd-wait-online.service; do
+for u in apt-daily.timer apt-daily-upgrade.timer man-db.timer e2scrub_all.timer fstrim.timer plymouth-quit-wait.service NetworkManager-wait-online.service systemd-networkd-wait-online.service; do
     systemctl mask "$u" 2>/dev/null || true
 done
