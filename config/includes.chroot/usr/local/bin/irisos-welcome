@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+import os, subprocess, webbrowser
+import gi
+gi.require_version("Gtk", "3.0")
+from gi.repository import Gtk
+
+OFF = os.path.expanduser("~/.config/irisos-welcome-off")
+
+def run(cmd):
+    subprocess.Popen(cmd)
+
+class Welcome(Gtk.Window):
+    def __init__(self):
+        super().__init__(title="Welcome to IrisOS")
+        self.set_default_size(420, 360)
+        self.set_position(Gtk.WindowPosition.CENTER)
+        box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12, margin=24)
+        self.add(box)
+
+        title = Gtk.Label()
+        title.set_markup("<span size='xx-large' weight='bold'>Welcome to IrisOS</span>")
+        box.pack_start(title, False, False, 0)
+        box.pack_start(Gtk.Label(label="Pick something to get started."), False, False, 0)
+
+        buttons = [
+            ("Install IrisOS", lambda b: run(["sudo", "-E", "calamares"])),
+            ("Open Terminal", lambda b: run(["x-terminal-emulator"])),
+            ("Change Wallpaper", lambda b: run(["gnome-control-center", "background"])),
+            ("IrisOS on GitHub", lambda b: webbrowser.open("https://github.com/iris18102006/IrisOS")),
+        ]
+        for label, cb in buttons:
+            btn = Gtk.Button(label=label)
+            btn.connect("clicked", cb)
+            box.pack_start(btn, False, False, 0)
+
+        check = Gtk.CheckButton(label="Show this on startup")
+        check.set_active(not os.path.exists(OFF))
+        check.connect("toggled", self.on_toggle)
+        box.pack_end(check, False, False, 0)
+
+    def on_toggle(self, check):
+        os.makedirs(os.path.dirname(OFF), exist_ok=True)
+        if check.get_active():
+            if os.path.exists(OFF):
+                os.remove(OFF)
+        else:
+            open(OFF, "w").close()
+
+win = Welcome()
+win.connect("destroy", Gtk.main_quit)
+win.show_all()
+Gtk.main()
