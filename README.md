@@ -191,4 +191,6 @@ IrisOS ships with a dev setup out of the box: C/C++, Python, Node, Java, Rust, G
 - polybar (bar): `/etc/skel/.config/polybar/config.ini`
 - rofi (launcher) + violet theme: `/etc/skel/.config/rofi/`
 - dunst (notifications): `/etc/skel/.config/dunst/dunstrc`
-- Shell: violet prompt, fastfetch greeting in interactive terminals, `fetch` alias (small logo), bat/fd aliases, zoxide.
+- Shell: fish (interactive bash sessions hand over to it) with the starship prompt and a fastfetch greeting.
+- GNOME extensions: Dash to Dock and Blur my Shell, enabled by default.
+- Firefox opens the IrisOS GitHub page as its homepage (`/etc/firefox/policies/policies.json`).
