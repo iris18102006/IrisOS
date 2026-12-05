@@ -168,17 +168,31 @@ yet to be continued as a project
 
 ## How it looks like
 
-![Desktop](screenshots/desktop.png)
-![Applications](screenshots/applications.png)
-![Terminal](screenshots/terminal.png)
- 
+Screenshots from the Dec 2026 build, running in QEMU.
 
-<img width="1271" height="815" alt="image" src="applications.png"/>
-<img width="1271" height="815" alt="image" src="desktop.png"/>
-<img width="1271" height="815" alt="image" src="terminal.png"/>
+### Boot
 
+![Boot menu](screenshots/v2-boot-menu.png)
 
+![Boot loading screen](screenshots/v2-boot-loading.png)
 
+![Plymouth splash](screenshots/v2-plymouth.png)
+
+### Desktop (GNOME)
+
+![Desktop with the dock](screenshots/v2-desktop.png)
+
+![Welcome app](screenshots/v2-welcome-app.png)
+
+![Overview](screenshots/v2-overview.png)
+
+![App grid](screenshots/v2-app-grid.png)
+
+![Files](screenshots/v2-files.png)
+
+![Quick settings](screenshots/v2-quick-settings.png)
+
+![Appearance settings with the flower wallpapers](screenshots/v2-appearance.png)
 
 ## Preinstalled dev tools
 
