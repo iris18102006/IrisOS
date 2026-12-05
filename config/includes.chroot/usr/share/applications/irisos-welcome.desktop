@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
-Name=Welcome to IrisOS
-Comment=Get started with IrisOS
+Name=IrisOS Welcome
 Exec=/usr/local/bin/irisos-welcome
 Icon=help-about
+Terminal=false
 Categories=System;
