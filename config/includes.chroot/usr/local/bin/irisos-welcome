@@ -1,51 +1,52 @@
 #!/usr/bin/env python3
-import gi, os, subprocess
+import os, subprocess, webbrowser
+import gi
 gi.require_version("Gtk", "3.0")
 from gi.repository import Gtk
 
-FLAG = os.path.expanduser("~/.config/irisos-welcome-done")
+OFF = os.path.expanduser("~/.config/irisos-welcome-off")
 
 def run(cmd):
-    subprocess.Popen(cmd, shell=True)
+    subprocess.Popen(cmd)
 
 class Welcome(Gtk.Window):
     def __init__(self):
         super().__init__(title="Welcome to IrisOS")
-        self.set_default_size(380, 300)
+        self.set_default_size(420, 360)
         self.set_position(Gtk.WindowPosition.CENTER)
-        box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=10, margin=20)
+        box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=12, margin=24)
         self.add(box)
 
         title = Gtk.Label()
         title.set_markup("<span size='xx-large' weight='bold'>Welcome to IrisOS</span>")
         box.pack_start(title, False, False, 0)
-        box.pack_start(Gtk.Label(label="you're in. look around."), False, False, 0)
+        box.pack_start(Gtk.Label(label="Pick something to get started."), False, False, 0)
 
-        for label, cmd in [
-            ("Install IrisOS", "sudo calamares"),
-            ("Open Terminal", "gnome-terminal"),
-            ("Change Wallpaper", "gnome-control-center background"),
-            ("IrisOS on GitHub", "xdg-open https://github.com/iris18102006"),
-        ]:
-            b = Gtk.Button(label=label)
-            b.connect("clicked", lambda _w, c=cmd: run(c))
-            box.pack_start(b, False, False, 0)
+        buttons = [
+            ("Install IrisOS", lambda b: run(["sudo", "-E", "calamares"])),
+            ("Open Terminal", lambda b: run(["x-terminal-emulator"])),
+            ("Change Wallpaper", lambda b: run(["gnome-control-center", "background"])),
+            ("IrisOS on GitHub", lambda b: webbrowser.open("https://github.com/iris18102006/IrisOS")),
+        ]
+        for label, cb in buttons:
+            btn = Gtk.Button(label=label)
+            btn.connect("clicked", cb)
+            box.pack_start(btn, False, False, 0)
 
-        self.check = Gtk.CheckButton(label="Don't show this again")
-        box.pack_start(self.check, False, False, 0)
-        close = Gtk.Button(label="Close")
-        close.connect("clicked", self.on_close)
-        box.pack_start(close, False, False, 0)
+        check = Gtk.CheckButton(label="Show this on startup")
+        check.set_active(not os.path.exists(OFF))
+        check.connect("toggled", self.on_toggle)
+        box.pack_end(check, False, False, 0)
 
-    def on_close(self, _w):
-        if self.check.get_active():
-            os.makedirs(os.path.dirname(FLAG), exist_ok=True)
-            open(FLAG, "w").close()
-        Gtk.main_quit()
+    def on_toggle(self, check):
+        os.makedirs(os.path.dirname(OFF), exist_ok=True)
+        if check.get_active():
+            if os.path.exists(OFF):
+                os.remove(OFF)
+        else:
+            open(OFF, "w").close()
 
-if os.path.exists(FLAG):
-    raise SystemExit
-w = Welcome()
-w.connect("destroy", Gtk.main_quit)
-w.show_all()
+win = Welcome()
+win.connect("destroy", Gtk.main_quit)
+win.show_all()
 Gtk.main()
