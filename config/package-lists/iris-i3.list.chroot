@@ -15,3 +15,4 @@ brightnessctl
 playerctl
 flameshot
 xserver-xorg-core
+xserver-xorg-input-libinput
