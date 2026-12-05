@@ -1,0 +1,8 @@
+{
+  "policies": {
+    "Homepage": { "URL": "https://github.com/iris18102006/IrisOS", "StartPage": "homepage" },
+    "Bookmarks": [
+      { "Title": "IrisOS on GitHub", "URL": "https://github.com/iris18102006/IrisOS", "Placement": "toolbar" }
+    ]
+  }
+}
