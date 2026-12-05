@@ -1,7 +1,7 @@
 [Desktop Entry]
 Type=Application
-Name=IrisOS Welcome
+Name=Welcome to IrisOS
 Exec=/usr/local/bin/irisos-welcome
 Icon=help-about
-Terminal=false
-Categories=System;
+X-GNOME-Autostart-enabled=true
+AutostartCondition=unless-exists irisos-welcome-off
