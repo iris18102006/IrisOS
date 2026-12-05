@@ -63,6 +63,7 @@ picture-options='zoom'
 
 [org.gnome.shell]
 favorite-apps=['firefox-esr.desktop', 'org.gnome.Terminal.desktop', 'geany.desktop', 'libreoffice-writer.desktop', 'org.gnome.Nautilus.desktop']
+enabled-extensions=['dash-to-dock@micxgx.gmail.com','blur-my-shell@aunetx']
 ```
 
 - **GTK theme:** Orchis-Dark (from `orchis-gtk-theme`, Debian's own build — verified via chroot, differs from Ubuntu's package)
