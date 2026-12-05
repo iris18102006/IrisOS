@@ -53,7 +53,7 @@ Configured via `config/includes.chroot/usr/share/glib-2.0/schemas/99_irisos.gsch
 [org.gnome.desktop.interface]
 color-scheme='prefer-dark'
 gtk-theme='Orchis-Dark'
-icon-theme='Papirus-Dark'
+icon-theme='Numix-Circle'
 cursor-theme='Bibata-Modern-Classic'
 
 [org.gnome.desktop.background]
