@@ -67,7 +67,7 @@ enabled-extensions=['dash-to-dock@micxgx.gmail.com','blur-my-shell@aunetx']
 ```
 
 - **GTK theme:** Orchis-Dark (from `orchis-gtk-theme`, Debian's own build — verified via chroot, differs from Ubuntu's package)
-- **Icon theme:** Papirus-Dark (from `papirus-icon-theme`; Tela was considered but is not packaged in Debian)
+- **Icon theme:** Numix-Circle (from `numix-icon-theme-circle`; switched from Papirus-Dark in Dec 2026, Tela was considered but is not packaged in Debian)
 - **Accent color:** purple
 - **Cursor theme:** Bibata-Modern-Classic (from `bibata-cursor-theme`; verified variants available: Modern-Amber, Modern-Classic, Modern-Ice, Original-Amber, Original-Classic, Original-Ice)
 
