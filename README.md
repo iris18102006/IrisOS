@@ -40,7 +40,7 @@ irisos-build/
 | `iris-core.list.chroot` | GNOME core, tweaks, fastfetch, gnome-terminal, geany, embedded tools (minicom, openocd, avrdude), Firefox ESR, LibreOffice, Calamares, Plymouth |
 | `iris-i3.list.chroot` | i3, polybar, picom, rofi, dunst, feh, kitty, flameshot, Xorg server packages and friends |
 | `live.list.chroot` | live-boot, live-config |
-| `my.list.chroot` | syslinux-utils, libpam-systemd, Orchis theme, Bibata cursor, Papirus icons |
+| `my.list.chroot` | syslinux-utils, libpam-systemd, Orchis theme, Bibata cursor, Numix-Circle icons, starship, Dash to Dock + Blur my Shell |
 | `firmware.list.chroot` | firmware-linux, misc-nonfree, iwlwifi, realtek, amd-graphics |
 | `kernel.list.chroot` | linux-image-amd64 |
 | `dev-*.list.chroot` | dev tools split by area: archive, build, cli, containers, debug, editors, go, java, network, node, python, rust, sql, vcs |
