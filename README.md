@@ -38,7 +38,7 @@ irisos-build/
 |---|---|
 | `desktop.list.chroot` | NetworkManager, wireless-tools, wpasupplicant |
 | `iris-core.list.chroot` | GNOME core, tweaks, fastfetch, gnome-terminal, geany, embedded tools (minicom, openocd, avrdude), Firefox ESR, LibreOffice, Calamares, Plymouth |
-| `iris-i3.list.chroot` | i3, polybar, picom, rofi, dunst, feh, kitty, flameshot and friends |
+| `iris-i3.list.chroot` | i3, polybar, picom, rofi, dunst, feh, kitty, flameshot, Xorg server packages and friends |
 | `live.list.chroot` | live-boot, live-config |
 | `my.list.chroot` | syslinux-utils, libpam-systemd, Orchis theme, Bibata cursor, Papirus icons |
 | `firmware.list.chroot` | firmware-linux, misc-nonfree, iwlwifi, realtek, amd-graphics |
