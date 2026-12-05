@@ -14,6 +14,7 @@ picture-options='zoom'
 
 [org.gnome.shell]
 favorite-apps=['firefox-esr.desktop', 'org.gnome.Terminal.desktop', 'geany.desktop', 'libreoffice-writer.desktop', 'org.gnome.Nautilus.desktop']
+enabled-extensions=['dash-to-dock@micxgx.gmail.com','blur-my-shell@aunetx']
 
 [org.gnome.login-screen]
 logo='/usr/share/pixmaps/irisos-logo.png'
