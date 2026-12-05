@@ -16,3 +16,4 @@ playerctl
 flameshot
 xserver-xorg-core
 xserver-xorg-input-libinput
+x11-xserver-utils
