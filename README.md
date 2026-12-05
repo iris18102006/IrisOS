@@ -3,7 +3,7 @@
 A custom Debian-based live/installable Linux distribution built with `live-build` (Debian Live), targeting `debian/trixie/amd64` (Debian 13).
  
 ## Overview
-
+ 
 
 - **Base:** Debian 13 (trixie), amd64, with `contrib non-free non-free-firmware` enabled
 - **Desktop:** GNOME Core (default) + i3 as a second session
