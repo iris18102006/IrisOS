@@ -1,0 +1,8 @@
+#!/bin/sh
+cat >> /etc/skel/.bashrc <<'BASHRC'
+
+# IrisOS: use fish for interactive shells
+if [[ $- == *i* && -x /usr/bin/fish && -z "$FISH_VERSION" ]]; then
+    exec fish
+fi
+BASHRC
